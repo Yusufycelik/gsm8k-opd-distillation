@@ -1,0 +1,7 @@
+torch
+transformers
+peft
+safetensors
+requests
+datasets
+vllm
